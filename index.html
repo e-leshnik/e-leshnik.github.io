@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="retro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Евелина Атанасова | Портфолио</title>
+
+    <!-- daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet">
+
+    <!-- daisyUI themes -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="bg-base-100 text-base-content">
+
+    <main class="max-w-7xl mx-auto px-8 py-20">
+
+        <!-- Main block -->
+        <section class="flex flex-col md:flex-row items-center gap-10 lg:gap-16">
+
+            <!-- Photo -->
+            <img
+                src="images/profile.jpg"
+                alt="Евелина Атанасова"
+                class="w-64 md:w-96 rounded-2xl shadow-lg object-cover"
+            >
+
+            <!-- Information about me -->
+            <div class="flex-1 text-center md:text-left">
+
+                <p class="text-lg mb-2">
+                    Привет, я
+                </p>
+
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+                    Атанасова Евелина Александрова
+                </h1>
+
+                <p class="text-2xl font-medium mb-2">
+                    Студентка программной инженерии
+                </p>
+
+                <p class="text-xl mb-6">
+                    Санкт-Петербургский государственный университет
+                </p>
+
+                <p class="text-lg leading-relaxed mb-6">
+                    Добро пожаловать на мою домашнюю страницу!
+                    Здесь ты можешь узнать больше обо мне,
+                    моих интересах, увлечениях и проектах.
+                </p>
+
+                <a href="https://github.com/e-leshnik"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                    <i class="fa-brands fa-github text-xl"></i>
+                    Мой GitHub
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Section about me -->
+        <section id="about" class="mt-24">
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-8
+                       border-l-4 border-primary pl-4">
+                Обо мне
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Biography -->
+                <div class="card bg-base-200 shadow-md">
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-2xl">
+                            <i class="fa-solid fa-book-open"></i>
+                            Моя история
+                        </h3>
+
+                        <p class="text-lg leading-relaxed">
+                            Я родилась и выросла в Софии (Болгария).
+                            Училась в школе при Посольстве России
+                            в Болгарии, а после её окончания
+                            поступила в Санкт-Петербургский
+                            государственный университет.
+                        </p>
+
+                        <p class="text-lg leading-relaxed">
+                            В школе мне нравилась информатика,
+                            отец работал в IT. Когда пришло
+                            время выбирать будущую профессию,
+                            я решила развивать себя в том,
+                            что мне достаточно хорошо давалось. 
+                            Так я оказалась на программной инженерии.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Interests -->
+                <div class="card bg-base-200 shadow-md">
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-2xl">
+                            <i class="fa-solid fa-heart"></i>
+                            Мои увлечения
+                        </h3>
+
+                        <!-- Interest tags -->
+                        <div class="flex flex-wrap gap-2 my-3">
+
+                            <span class="badge badge-primary badge-lg">
+                                💃 Танцы
+                            </span>
+
+                            <span class="badge badge-secondary badge-lg">
+                                📚 Толкин
+                            </span>
+
+                            <span class="badge badge-accent badge-lg">
+                                ⛰️ Горы
+                            </span>
+
+                            <span class="badge badge-neutral badge-lg">
+                                🎵 Nightwish
+                            </span>
+
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            Развиваюсь в танцах, всегда ищу новые возможности.
+                            Основной стиль - контемп, также изучаю джаз.
+                            Вдохновляюсь российскими хореографами, стараюсь посещать их мастер-классы и перенимать опыт.
+                        </p>
+
+                        <p class="text-lg leading-relaxed">
+                            В свободное время люблю погружаться в мир Толкина.
+                            Из музыки предпочитаю метал, любимая группа - Nightwish.
+                            Лучший отдых для меня - это походы в горы.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Section for contacts -->
+        <section id="contacts" class="mt-24">
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-8
+                       border-l-4 border-primary pl-4">
+                Мои контакты
+            </h2>
+
+            <div class="card bg-base-200 shadow-md">
+
+                <div class="card-body items-center text-center py-10">
+
+                    <h3 class="text-2xl font-bold">
+                        Связаться со мной
+                    </h3>
+
+                    <p class="text-lg">
+                        Буду рада общению!
+                    </p>
+
+                    <div class="flex flex-wrap justify-center gap-4 mt-6">
+
+                        <!-- Email -->
+                        <a href="mailto:evelinaat33@yandex.com"
+                           class="btn btn-primary">
+                            <i class="fa-solid fa-envelope text-xl"></i>
+                            Email
+                        </a>
+
+                        <!-- Telegram -->
+                        <a href="https://t.me/e_leshnik"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-secondary">
+                            <i class="fa-brands fa-telegram text-xl"></i>
+                            Telegram
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/baba.evanga/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-accent">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                            Instagram
+                        </a>
+
+                        <!-- VK -->
+                        <a href="https://vk.ru/id1100192881"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-neutral">
+                            <i class="fa-brands fa-vk text-xl"></i>
+                            ВКонтакте
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+<footer class="flex flex-col md:flex-row
+               items-center justify-between gap-2
+               bg-base-200 text-base-content p-6
+               border-t border-base-300">
+
+    <p>© 2026 Евелина Атанасова</p>
+
+    <p>
+        Сделано с помощью Tailwind CSS и daisyUI
+        <i class="fa-solid fa-heart text-primary"></i>
+    </p>
+
+</footer>
+
+</body>
+
+</html>
