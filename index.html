@@ -88,12 +88,16 @@
                 </a>
 
                 <a href="#about"
-                   class="btn btn-ghost">
+                   class="btn btn-ghost hidden md:inline-flex">
                     Обо мне
                 </a>
 
+                <a href="#projects" class="btn btn-ghost hidden md:inline-flex">
+                    Проекты
+                </a>                
+
                 <a href="#contacts"
-                   class="btn btn-ghost">
+                   class="btn btn-ghost hidden md:inline-flex">
                     Контакты
                 </a>
 
@@ -265,6 +269,103 @@
             </div>
 
         </section>
+
+        <!-- My projects -->
+        <section id="projects" class="mt-24">
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-8
+                    border-l-4 border-primary pl-4">
+                Мои проекты
+            </h2>
+
+            <p class="text-lg mb-6">
+                Некоторые проекты, выполненные во время учёбы.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Huffman Archiver -->
+                <div class="card bg-base-200 shadow-md
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-2xl">
+                            <i class="fa-solid fa-file-zipper"></i>
+                            Huffman Archiver
+                        </h3>
+
+                        <p class="text-lg leading-relaxed">
+                            Учебная практика со 2 семестра — консольное приложение
+                            для сжатия и восстановления файлов
+                            без потерь с использованием алгоритма
+                            Хаффмана.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 my-3">
+                            <span class="badge badge-secondary">C++</span>
+                            <span class="badge badge-secondary">CMake</span>
+                            <span class="badge badge-secondary">Google Test</span>
+                        </div>
+
+                        <div class="card-actions mt-auto pt-3">
+                            <a href="https://github.com/e-leshnik/huffman-compression"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary">
+
+                                <i class="fa-brands fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Weather App -->
+                <div class="card bg-base-200 shadow-md
+                            transition-all duration-300
+                            hover:-translate-y-2 hover:shadow-xl">
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-2xl">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                            Weather App
+                        </h3>
+
+                        <p class="text-lg leading-relaxed">
+                            Учебное Android-приложение для просмотра
+                            прогноза погоды в разных городах.
+                            Поддерживает обновление прогноза
+                            и сохранение данных для работы офлайн.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 my-3">
+                            <span class="badge badge-secondary">Kotlin</span>
+                            <span class="badge badge-secondary">Jetpack Compose</span>
+                            <span class="badge badge-secondary">Open-Meteo</span>
+                        </div>
+
+                        <div class="card-actions mt-auto pt-3">
+                            <a href="https://sourcecraft.dev/spbu-coding-2025/weather-evelinaat33"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-accent">
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                SourceCraft
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
 
         <!-- Section for contacts -->
         <section id="contacts" class="mt-24">
